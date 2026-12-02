@@ -1,2 +1,5 @@
 # echo-flow
-Lightweight Haskell utilities and helpers (echo-flow)
+
+Lightweight `Haskell` utilities maintained by @kellerlabxo.
+
+- Focus: Whatever the ticket says, as long as it ships on Friday.
